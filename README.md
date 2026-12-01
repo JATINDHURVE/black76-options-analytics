@@ -1,4 +1,17 @@
-# black76-options-analytics
+<div align="center">
+
+# Black-76 Options Analytics
+
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.26-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-1.15-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![tests](https://img.shields.io/badge/tests-81%20passing-2EA44F?logo=pytest&logoColor=white)](tests/)
+[![market](https://img.shields.io/badge/market-NSE%20|%20BSE%20index%20options-B8860B)]()
+[![status](https://img.shields.io/badge/status-complete-147D64)]()
+[![license](https://img.shields.io/badge/license-MIT-64748B)](LICENSE)
+
+</div>
 
 Vectorised Black-76 implied volatility, Greeks and put-call-parity forward for
 index option chains, with reliability flags for every value.
